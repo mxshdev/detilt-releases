@@ -4,9 +4,9 @@
 
 Раньше это были две программы, Desilt и Framelift. Теперь одна, для Windows, macOS, Linux и Steam Deck.
 
-[In English](#in-english)
+[In English](#in-english) · [Скачать](https://github.com/mxshdev/detilt-releases/releases/latest)
 
-**Первая версия готовится.** Когда она выйдет, она появится в [выпусках](https://github.com/mxshdev/detilt-releases/releases).
+![Окно Detilt](window.png)
 
 ## Как установить
 
@@ -22,7 +22,7 @@
 - **Windows:** «Подробнее» → «Выполнить в любом случае».
 - **macOS:** «Системные настройки» → «Конфиденциальность и безопасность» → «Всё равно открыть».
 
-Скачивайте только с этой страницы.
+Скачивайте только с этой страницы. На Windows и Mac новые версии ставятся кнопкой в окне, на Linux их скачивают отсюда.
 
 ## Что уходит с компьютера
 
@@ -36,7 +36,7 @@ Computer on tilt? Back to normal. Detilt cleans, tunes and speeds up a computer:
 
 It used to be two programs, Desilt and Framelift. Now it is one, for Windows, macOS, Linux and Steam Deck.
 
-**The first version is being prepared.** Once it is out, it will be among the [releases](https://github.com/mxshdev/detilt-releases/releases).
+[Download](https://github.com/mxshdev/detilt-releases/releases/latest)
 
 ### Install
 
@@ -52,7 +52,7 @@ The program is not signed with certificates of Microsoft or Apple yet, so the sy
 - **Windows:** "More info" → "Run anyway".
 - **macOS:** System Settings → Privacy & Security → "Open Anyway".
 
-Download it from this page only.
+Download it from this page only. On Windows and a Mac newer versions are installed with a button in the window, on Linux they are downloaded from here.
 
 ### What leaves the computer
 
