@@ -2,6 +2,42 @@
 
 What a person notices, newest first. The program shows its own version's part in the window and in `detilt about --json`, and an update tells of itself with the same words. A line is `what: why it is good`, the same number of them in both languages. What is not given out yet stands under `next`; `make release VERSION=0.5.0` gives it its number.
 
+## 0.15.0 - 2026-12-29
+
+### ru
+
+#### Новое
+
+- YouTube и Discord: если их замедляют, один переключатель в «Проверке интернета» помогает им открываться в браузере, и сразу видно, открылись ли. Игры и остальные сайты идут напрямую, драйвер и права администратора не нужны. Работает в Windows, пока Detilt открыт, голоса в Discord не касается
+
+#### Лучше
+
+- Мини-виджет: раскрывается в одно дело с одной кнопкой: сколько можно очистить, как идёт чистка, сколько освободилось или чего не хватает. Главное видно сразу, а кнопка делает именно то, что сейчас нужно
+- Вне окна: мини-виджет, цифры у часов и меню набраны тем же шрифтом, что и окно, читать их легче
+- Отчёт о проблеме: письмо открывается сразу с нашим адресом, искать его не нужно
+- Проверка интернета: у FACEIT его настоящий логотип, его легче найти среди остальных
+
+#### Исправлено
+
+- Клавиша Tab: больше не останавливается на заголовке страницы и панели, где нажимать нечего, так что до кнопок на один шаг ближе
+
+### en
+
+#### New
+
+- YouTube and Discord: where they are slowed down, one switch in the internet check helps them open in the browser, and says at once whether they did. Games and all other sites go straight, with no driver and no administrator. Works on Windows while Detilt is open, and not for voice in Discord
+
+#### Better
+
+- Mini widget: opens to one thing with one button: how much can be cleaned, how a cleaning goes, what it has freed, or what runs out. What matters is seen at once, and the button does just what is needed now
+- Outside the window: the mini widget, the figures beside the clock and the menu have the letters of the window and are easier to read
+- Report of a problem: the letter opens with our address in it, so there is nothing to look for
+- Internet check: FACEIT has its real logo and is easier to find among the others
+
+#### Fixed
+
+- The Tab key: no longer stops on the heading of a page and of the panel, where there is nothing to press, so the buttons are one step nearer
+
 ## 0.14.0 - 2026-12-29
 
 ### ru
