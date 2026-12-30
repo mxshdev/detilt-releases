@@ -1,0 +1,2 @@
+# The program opens an entry with its text already in it. That needs the blank form to stay.
+blank_issues_enabled: true

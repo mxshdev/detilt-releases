@@ -1,0 +1,51 @@
+name: Something is wrong · Что-то не так
+description: It breaks off, stands still or does the wrong thing · Падает, зависает или делает не то
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this page. In Detilt, "Settings → Report a problem" makes the text for it without names and paths.
+
+        Эту страницу видят все. В Detilt «Настройки → Сообщить о проблеме» соберёт текст для неё без названий и путей.
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened · Что случилось
+      description: What you pressed and what you saw · Что вы нажали и что увидели
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What was expected · Чего ждали
+  - type: input
+    id: version
+    attributes:
+      label: Version · Версия
+      description: Settings → About, or `detilt version` · Настройки → О программе или `detilt version`
+      placeholder: 0.14.0
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: System · Система
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: From the program · Из программы
+      description: The lines of `detilt report` you are ready to show everybody · Строки `detilt report`, которые вы готовы показать всем
+      render: text
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you send · Прежде чем отправить
+      options:
+        - label: Nothing here that I would not show everybody · Здесь нет того, что я не показал бы всем
+          required: true

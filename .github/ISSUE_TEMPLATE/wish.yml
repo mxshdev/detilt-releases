@@ -1,0 +1,27 @@
+name: A wish · Пожелание
+description: Something is missing or could be simpler · Чего-то не хватает или могло быть проще
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read this page. · Эту страницу видят все.
+  - type: textarea
+    id: wish
+    attributes:
+      label: The wish · Чего не хватает
+    validations:
+      required: true
+  - type: textarea
+    id: for
+    attributes:
+      label: What for · Зачем это нужно
+      description: What you do today without it · Как вы обходитесь сейчас
+  - type: dropdown
+    id: system
+    attributes:
+      label: System · Система
+      multiple: true
+      options:
+        - macOS
+        - Windows
+        - Linux
