@@ -2,6 +2,50 @@
 
 What a person notices, newest first. The program shows its own version's part in the window and in `detilt about --json`, and an update tells of itself with the same words. A line is `what: why it is good`, the same number of them in both languages. What is not given out yet stands under `next`; `make release VERSION=0.5.0` gives it its number.
 
+## 0.16.0 - 2026-12-30
+
+### ru
+
+- Вкладки: на Windows это одна дорожка с бегунком, как на Mac и Linux, поэтому видно, что они относятся к одному и тому же
+- Меню у полей: открывается и долгим нажатием пальца
+- Списки: открываются внутрь окна и не вылезают за край карточки
+- Стекло на Mac: преломляет то, что под ним, а отражения рядом с меню слабеют и размываются с расстоянием, как настоящие
+- Панели на Windows: материал тот же, что у самой системы, поэтому окно выглядит в ней своим
+- Кнопки: длинные слова не вылезают за край узкого окна, а ответы встают друг под другом
+- Стекло: преломляет страницу по краям, сливается каплями и светится под рукой, а слова на нём читаются над любым фоном
+- Подложка выбранного: едет под палец или курсор сразу по нажатию, в руке становится каплей стекла и красит то, над чем лежит, поэтому выбор чувствуется под рукой
+- Списки и меню: открываются сразу по нажатию, подсветка плавно бежит за рукой, а выбрать можно одним движением, не отпуская кнопку
+- Выбор из списка: подложка лежит на выбранной строке и едет только по нажатию или под рукой, поэтому видно, что выбрано, а не где курсор
+- Переключатели и ползунки: под рукой из того же стекла, что и всё остальное, и сквозь ручку видно, по чему она едет
+- Рамка фокуса: повторяет форму того, что выделяет
+- Узкое окно на «Настройках»: карточки перестраиваются плавно, без рывка
+- Меню и окна: раскрываются ровно, без скачка на последнем кадре
+- Узкое окно: страницы помещаются целиком, маленькие кнопки остаются в своей строке, а внизу полоса из пяти мест, как на iPhone, и «Ещё» со всеми разделами
+- Прокрутка: то, что едет под колесом, не подсвечивается, а у края списков и окон строки плавно растворяются
+- Поиск: раздел находится по своему имени и на том языке, на котором окно не говорит
+- Безопасность на Linux: другая программа не может оборвать связь окна с рабочим столом или занять через неё память
+
+### en
+
+- Tabs: on Windows they are one track with a mark that glides, as on a Mac and Linux, so it is seen that they belong together
+- The menu of a field: opens by a finger that stays, too
+- Lists: open toward the middle of the window and stay inside their card
+- Glass on a Mac: bends what is under it, and what is mirrored beside the menu fades and softens with its distance, as real reflections do
+- Panels on Windows: made of the same material as those of the system, so the window looks at home there
+- Buttons: long words stay inside a narrow window, and answers stand one under the other
+- Glass: bends the page at its edges, flows together like drops and lights up under the hand, and words on it are readable over any page
+- The mark on what is chosen: goes under a finger or the pointer as soon as it is pressed, is a drop of glass in the hand and colors what it lies over, so a choice is felt
+- Lists and menus: open as soon as they are pressed, the light runs after the hand, and one movement without letting go is enough to choose
+- A choice from a list: its mark lies on the chosen line and goes only where it is pressed or pulled, so it shows what is chosen and not where the pointer is
+- Switches and sliders: in the hand they are of the same glass as all the rest, and what the thumb slides on is seen through it
+- The ring of the keyboard: has the shape of what it is around
+- Settings in a narrow window: cards go to their new places evenly, without a jump
+- Menus and dialogs: open evenly, without a jump in the last frame
+- A narrow window: pages fit in whole, small buttons stay in their line, and at the foot are five places and More with every part
+- Scrolling: what goes by under the wheel does not light up, and lines dissolve softly at the ends of lists and dialogs
+- Search: a page is found by its name in the language the window does not speak, too
+- Safety on Linux: no other program can cut the window off from the desktop or use up memory through it
+
 ## 0.15.0 - 2026-12-29
 
 ### ru
