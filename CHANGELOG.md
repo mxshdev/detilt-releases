@@ -2,6 +2,122 @@
 
 What a person notices, newest first. The program shows its own version's part in the window and in `detilt about --json`, and an update tells of itself with the same words. A line is `what: why it is good`, the same number of them in both languages. What is not given out yet stands under `next`; `make release VERSION=0.5.0` gives it its number.
 
+## 0.17.0 - 2026-12-31
+
+### ru
+
+- Диск: копии программ, которые делят место на диске (например, копии Chrome), больше не считаются каждая по полному размеру, поэтому карта не пугает лишними сотнями гигабайт
+- Диск: у того, что можно удалить, корзина прямо в строке, поэтому не нужно искать действие в меню
+- Диск: видно, сколько удалённое ещё занимает, и его можно стереть тут же, поэтому место освобождается, когда оно нужно
+- Затемнение окон на Mac: каждое окно Detilt затемняет фон своего монитора отдельно, поэтому несколько окон на разных экранах остаются видны одновременно
+- Игровые показатели поверх игры: функция доступна в обычной версии, без временного режима Preview
+- Проверка и очистка: статус показывает текущий шаг и системные показатели, поэтому видно, чем занято приложение
+- Навигация: переход и повторный выбор страницы, а также клик по заголовку возвращают её к началу
+- Капля на вкладках и в нижней полосе: всё, что под ней, сразу в цвете выбранного и больше не мигает белым, пока её держит палец
+- Копирование: окно коротко говорит «Скопировано», поэтому не надо гадать, сработало ли
+- Сообщения внизу: уходят, если толкнуть их вбок или обратно к краю, поэтому не надо целиться в крестик
+- Переключатель и ползунки: в руке это та же линза, что на iPhone, держатся под пальцем сколько угодно и отвечают, только когда их отпустят
+- Прокрутка пальцем: если провести вверх или вниз по переключателю или ползунку, едет страница, а настройка не меняется
+- Закрытие окон: у шторок, всплывающих окошек и поиска один и тот же крестик, крупный под палец и вровень с заголовком, поэтому в него не надо целиться
+- Фон за диалогами: темнеет одинаково у всех окон и так, как принято в вашей системе, а в настройках вида его можно размыть
+- Нижняя полоса: подписи и значки под каплей больше не дрожат и не меняют размер, а клавиатура телефона наезжает поверх полосы, как на iPhone
+- Поиск: крестик, который стирает набранное, лежит внутри поля и не путается с тем, что закрывает окно, а «ничего не нашлось» стоит ровно посередине под полем, и над клавиатурой тоже
+- Вид macOS на телефоне: вкладки, меню, поля и кнопки тех же размеров, что у iPhone, а не растянутые с компьютера
+- Выбор одного из нескольких: точка вырастает в своём кружке, а не перелетает к нему из соседнего
+- Наведение порядка: по всему окну проходит волна света, а пыль со всех углов втягивается в питомца, поэтому сразу видно, что работа идёт
+- Фон за диалогами: каждый раз темнеет и светлеет плавно и до самого края, поэтому ничего не мигает
+- Боковая навигация на Mac: то, что рядом, отражается у её края своей формой, а отдаляясь, расплывается и гаснет, как в настоящем стекле
+- Ползунки: на 0 и на 100 цвет доходит ровно до края
+- Ввод времени: часы, минуты и половина дня набираются целиком цифрами и нажатием
+- Списки и меню: прокручиваются от края до края, выбранная строка выделена сама и без галочки, а там, где выбирают несколько, галочка остаётся
+- Кнопки и списки под пальцем: стали ниже, а попасть по ним так же легко
+- Календарь: месяцы листаются пальцем и не вылезают за край, а числа крупнее под палец
+- Подсказки и ошибки полей: выезжают и проявляются, а не возникают рывком
+- Список, который расставляют по порядку: взятая строка остаётся одной карточкой, а не карточкой в карточке
+- Строка, которую сталкивают вбок: если довести до конца, она сразу удаляется, закрепляется или отмечается прочитанной
+- Переходы: страница выезжает поверх прежней или сменяет её так, как принято в вашей системе, и ничего не мигает
+- Свайп назад: страница едет за пальцем с любого места, а не только от края, и её можно вернуть, не отпуская
+- Боковая панель на узком экране: там, где возвращаться некуда, тот же свайп открывает все разделы
+- Нижняя панель на узком экране: потяните её вверх, и выедут все разделы
+- Копирование выделенного: скопированный текст больше не остаётся подсвеченным, а в полях ввода выделение остаётся, чтобы его можно было сразу заменить
+- Календарь и карусель: палец, который ведут по ним вверх или вниз, прокручивает страницу
+- Страница на iPhone занимает весь экран: содержимое проходит под часами и под панелью Safari, а кнопки остаются на свободном месте
+- Поиск: под последней строкой больше нет пустого места
+- Прокрутка в режиме энергосбережения: быстрый свайп летит так же далеко, как обычно, а не замирает на месте; то же с каруселью, календарём, шторками и колёсами выбора
+- Удаление программ на Mac: теперь уходят и те, что стоят из App Store или держат части в системе; Finder спросит пароль и уберёт программу в Корзину
+- Боковая навигация: стекло под пальцем на первой строке больше не срезано сверху
+- YouTube и Discord: переключателя в «Проверке интернета» больше нет, потому что он не помогал; сайты идут напрямую, как без Detilt
+- Языки: остались русский, английский и испанский, поэтому программа меньше; если был выбран немецкий или португальский, теперь она говорит на языке компьютера
+- Главные кнопки: стали выпуклыми, с тонким бликом и мягкой тенью, и вдавливаются под пальцем
+- Вкладки сверху: стеклянная капля больше не обрезается, а последняя вкладка видна целиком
+- Стекло: рамка тоньше и чище, а сквозь меню виден только размытый фон, поэтому текст читается легче
+- Ползунки: рядом с отметкой значение примагничивается к ней
+- Сообщения: новое выезжает снизу и встаёт перед остальными, сколько бы их ни пришло подряд
+- Телефон, который держат боком: полоса внизу остаётся под рукой, а не превращается в боковую навигацию
+- Столбики на графиках: снизу ровные, а скруглены только сверху
+- Проверка компьютера: видно, какой идёт шаг, где он сейчас и сколько осталось; «Оптимизировать» можно нажать сразу, и окно спросит согласия, как только проверка закончится
+- Мини-виджет: предлагает оптимизацию, а не просто открыть окно, и повторяет цвет и тему главного окна сразу, как вы их меняете
+- Окно, быстрая панель, мини-виджет и значок у часов: говорят одно и то же, в том числе когда идёт повторная проверка или она не удалась
+- Цвета на Mac: главное окно и мини-виджет теперь одного оттенка на любом мониторе
+- Значок программы: кроме синего есть тёмный, графитовый и светлый, поэтому он подходит к вашему рабочему столу; остальные есть в Plus, а выбранный остаётся и после него
+
+### en
+
+- Disk: copies that share their room on the disk, such as those of Chrome, are no longer counted each at full size, so the map does not frighten with hundreds of gigabytes that are not there
+- Disk: what can be deleted has a bin in its own row, so there is no looking for it in a menu
+- Disk: you see how much room the deleted still takes and can erase it there and then, so the room comes free when you need it
+- Dimming windows on a Mac: each Detilt window dims the background on its own display, so several windows on different screens stay visible at once
+- Game figures over a game: the feature is available in the stable version without a temporary Preview stage
+- Checking and cleaning: the status shows the current step and system readings, so it is clear what the program is doing
+- Navigation: changing or choosing a page again, and clicking its heading, return it to the top
+- The drop on tabs and in the bar at the foot: everything under it has the color of the chosen one at once and no longer flickers white while a finger holds it
+- Copying: the window says "Copied" for a moment, so nobody has to guess whether it worked
+- Messages at the foot: a push to a side or back to the edge puts one away, so nobody has to aim at the cross
+- The switch and the sliders: in the hand the same lens as on an iPhone, held for as long as a finger stays and answering only when it leaves
+- Scrolling with a finger: going up or down over a switch or a slider moves the page and changes no setting
+- Closing: sheets, small windows and the search have the same cross, large enough for a finger and level with the title, so nobody has to aim at it
+- Behind dialogs: the page goes darker by the same amount for all of them, as your system does it, and can be blurred in the settings of the look
+- The bar at the foot: names and signs under the drop no longer tremble or change their size, and the keys of a phone come over the bar as on an iPhone
+- Search: the cross that clears what is written lies inside the field and is not taken for the one that closes, and "nothing found" stands in the middle under the field, over the keys of a phone too
+- The look of macOS on a phone: tabs, menus, fields and buttons have the sizes of an iPhone and are not those of a computer drawn out
+- Choosing one of several: the point grows in its own round and no longer flies there from another
+- Putting in order: a wave of light goes over the whole window, and dust from every corner is drawn into the companion, so you see that the work is on
+- Behind dialogs: the page darkens and clears smoothly each time and down to the very edge, so nothing blinks
+- Side navigation on a Mac: things next to it are mirrored at its edge with their form, and blur and fade as they move away, as in real glass
+- Sliders: at 0 and at 100 the color goes to the very end
+- Writing a time: hours, minutes and the half of the day are filled in with digits and a press alone
+- Lists and menus: they scroll from edge to edge, the chosen line is lit and has no tick, and the tick stays where several can be chosen
+- Buttons and lists under a finger: lower than before, and as easy to hit
+- The calendar: a finger turns the months, they stay within their edge, and the days are large enough for it
+- Hints and what is wrong with a field: they slide and fade in and no longer jump
+- A list to put in order: the row in the hand is one card and not a card within a card
+- A row that is pushed aside: all the way, it is deleted, pinned or marked as read at once
+- Going from page to page: the new one slides over the old or takes its place as your system does it, and nothing blinks
+- Swiping back: the page follows the finger from anywhere and not only from the edge, and can be put back before you let go
+- The panel at the side of a narrow screen: where there is nothing to go back to, the same swipe opens every section
+- The bar at the foot of a narrow screen: pull it up and every section comes out
+- Copying a part of a text: what was copied is no longer left marked, while in a field it stays, so that it can be written over at once
+- The calendar and slides: a finger that goes up or down over them scrolls the page
+- A page on an iPhone takes the whole screen: what is on it goes on under the clock and under the bar of Safari, while what is pressed stays clear of both
+- Search: no empty room is left under the last row any more
+- Scrolling while a phone saves its battery: a quick swipe goes on as far as ever instead of stopping dead, and so do slides, the calendar, drawers and wheels to pick from
+- Removing programs on a Mac: those from the App Store and those with parts in the system go as well now; the Finder asks for a password and moves the program to the Trash
+- The navigation at the side: the glass under a finger on the first line is no longer cut at its top
+- YouTube and Discord: the switch in the internet check is gone, for it did not help; the sites go straight, as they do without Detilt
+- Languages: English, Russian and Spanish stay, so the program is smaller; whoever had German or Portuguese now has the language of the computer
+- Main buttons: raised, with a fine light on their edge and a soft shade, and pressed in under a finger
+- Tabs at the top: the drop of glass is no longer cut, and the last tab is seen whole
+- Glass: its edge is finer and cleaner, and only a blurred page is seen through a menu, so words are easier to read
+- Sliders: near a mark the value is drawn to it
+- Messages: a new one rises from below and stands before the others, however many come one after another
+- A phone held on its side: the bar at the foot stays under the hand and does not turn into navigation at the side
+- Columns in charts: straight at the foot and round only at the top
+- Checking the computer: you see which step it is at, where it is and how long is left; "Optimize" can be pressed at once, and the window asks for your consent as soon as the check is over
+- The small window in the corner: offers to optimize instead of only opening the window, and follows the color and the shade of the main window as soon as you change them
+- The window, the quick panel, the small window and the sign beside the clock: say the same, also while the computer is checked again and when that did not work
+- Colors on a Mac: the main window and the small one have the same shade on every screen
+- App icon: besides the blue one there are a dark, a graphite and a light one, so it suits your desktop; the others come with Plus, and the one you picked stays after it
+
 ## 0.16.0 - 2026-12-30
 
 ### ru
