@@ -2,6 +2,16 @@
 
 What a person notices, newest first. The program shows its own version's part in the window and in `detilt about --json`, and an update tells of itself with the same words. A line is `what: why it is good`, the same number of them in both languages. What is not given out yet stands under `next`; `make release VERSION=0.5.0` gives it its number.
 
+## 0.17.1 - 2027-01-01
+
+### ru
+
+- Боковая навигация на Mac: отражение у края сохраняет форму, а дальше мягко размывается и гаснет без крупных цветных пятен
+
+### en
+
+- Side navigation on a Mac: the reflection keeps its shape at the edge, then softly blurs and fades without large colored smears
+
 ## 0.17.0 - 2026-12-31
 
 ### ru
